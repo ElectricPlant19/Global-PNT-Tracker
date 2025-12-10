@@ -57,9 +57,7 @@ heath_monitor/
 ├── find_beidou_norad_ids.py       # Helper script to find BeiDou NORAD IDs
 ├── requirements.txt               # Python dependencies
 ├── README.md                      # This documentation
-├── BEIDOU3_INTEGRATION.md         # BeiDou-3 integration guide
-├── BEIDOU3_SUMMARY.md             # BeiDou-3 constellation overview
-└── DOP_FIX_EXPLANATION.md         # DOP calculation methodology
+
 ```
 
 ## 🔧 Module Descriptions
